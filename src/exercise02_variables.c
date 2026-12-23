@@ -21,12 +21,9 @@ int main(void)
    char section = 'B';
 
    printf("Number of courses: %d\n", numberOfCourses);
-   printf("Average mark: %.1f\n", averageMark);
-   printf("Distance to campus (Km): %.2f\n", distanceToCampusKm);
+   printf("Average mark: %f\n", averageMark);
+   printf("Distance to campus (Km): %f\n", distanceToCampusKm);
    printf("section: %c\n", section);
 
    return 0;
 }
-
-Picture Ipt.png
-Picture Otp.png
